@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url("img.jpg");
+    background-size: cover;
+}
+
+.container{
+    height: 350px;
+    width: 400px;
+    border: 1px solid gray;
+    margin: 150px 530px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(3px);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.box{
+    height: 35px;
+    width: 96%;
+    border: 1px solid white;
+    border-radius: 30px;
+    margin-top: 30px;
+    padding:16px 5px 0px 15px;
+}
+
+.box input{
+    background: transparent;
+    outline: none;
+    border: none;
+    font-size: 1.1rem;
+    color: gray;
+}
+
+.box i{
+    float: right;
+    padding-right: 15px;
+    color: white;
+}
+
+.rem-section{
+    margin-top: 12px;
+}
+
+.rem-section .rem{
+    color: white;
+}
+
+.rem-section .pass{
+    color: white;
+    float: right;
+    text-decoration: none;
+}
+
+.btn{
+    height: 40px;
+    width: 100%;
+    border-radius: 30px;
+    border: 1px solid white;
+    margin: 15px 0px;
+    font-size: 1.1rem;
+    padding: 6px 10px 6px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.account{
+    color: white;
+    text-decoration: none;
+    margin-left: 85px;
+}
+
+.register{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 85px;
+}
